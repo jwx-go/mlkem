@@ -23,13 +23,10 @@ import "encoding/binary"
 // (content encryption) algorithm; for key-wrap mode, the "alg" (key
 // encryption) algorithm. ssLen is the desired output length in bytes.
 //
-// Interop caveat: draft-ietf-jose-pqc-kem is still at -05 and ships no
-// KAT vectors or worked examples. The byte layout of X is pinned locally
-// by kdf_test.go (derived from the spec chain above) but has not been
-// cross-validated against a second conforming JOSE implementation,
-// because no such implementation exists at the time of writing. Any
-// future draft revision that tightens the AlgorithmID or SuppPubInfo
-// encoding will break wire-level interop with messages produced here.
+// Interop caveat: -05 is the last revision with a JOSE binding and has no KAT
+// vectors or worked examples. The byte layout of X is pinned locally by
+// kdf_test.go (derived from the spec chain above) and had not been
+// cross-validated against a second JOSE implementation when it was written.
 func deriveKey(sharedSecret []byte, alg string, ssLen int) []byte {
 	algBytes := []byte(alg)
 
