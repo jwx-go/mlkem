@@ -11,11 +11,9 @@ ML-KEM key types and JWE encryption/decryption with the AKP key type.
 
 ## Why a separate module?
 
-The JOSE binding for ML-KEM is specified by `draft-ietf-jose-pqc-kem`, which is
-still an Internet-Draft (currently -05, expires 2026-06-12). Per project
-policy, draft-spec algorithms ship as companion modules so the core jwx tracks
-only stable RFCs. Once the draft is published as an RFC, this support may move
-back into core jwx.
+- Implements `draft-ietf-jose-pqc-kem-05` (last revision with a JOSE binding; -06 is COSE only → `draft-ietf-cose-pqc-kem`).
+- JOSE WG PQ draft is now `draft-ietf-jose-hpke-pq-pqt` (ML-KEM through HPKE) → not implemented here.
+- NEVER change `alg` names, KDF input, or JWK fields to follow the COSE draft. Existing keys and messages depend on them.
 
 ## Architecture
 

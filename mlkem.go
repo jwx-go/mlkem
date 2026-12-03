@@ -5,10 +5,11 @@
 // registration system, enabling ML-KEM key types and JWE encryption /
 // decryption with the AKP (Algorithm Key Pair) JWK key type.
 //
-// This exists as a separate module because the JOSE binding for ML-KEM is
-// specified by draft-ietf-jose-pqc-kem, which is still an Internet-Draft.
-// Once the draft is published as an RFC, this support may move directly into
-// jwx and this module will be deprecated.
+// This module implements the JOSE binding in draft-ietf-jose-pqc-kem-05, the
+// last revision that defines ML-KEM for JOSE. Revision -06 covers only COSE.
+// The JOSE working group's current PQ draft, draft-ietf-jose-hpke-pq-pqt,
+// defines ML-KEM through HPKE with different algorithm names and messages, and
+// this package does not implement it.
 //
 // Import this package for its side effects to enable ML-KEM support:
 //

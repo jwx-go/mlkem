@@ -1,5 +1,10 @@
 # ML-KEM Support for JWE
 
+> **Superseded specification (noted 2026-12-03).** The text below was written against
+> `draft-ietf-jose-pqc-kem-05` while it was an active JOSE working group draft. Revision -06 removed JOSE, and the
+> JOSE working group now defines ML-KEM through HPKE in `draft-ietf-jose-hpke-pq-pqt`. Statements below about the
+> draft's status and the reasons for choosing it describe the earlier state.
+
 **Status**: Draft (revised after adversarial review)
 **Branch**: develop-v4
 **Spec reference**: [draft-ietf-jose-pqc-kem-05](https://datatracker.ietf.org/doc/draft-ietf-jose-pqc-kem/)
